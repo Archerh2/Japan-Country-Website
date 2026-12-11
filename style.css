@@ -38,24 +38,26 @@ nav {
   flex-direction: column;
   height: 250px;
   background-color: Plum;
+  overflow: hidden;
 }
 
 #culture img {
-  width: 90%;
-  height: 60%;
+  width: 80%;
+  height: 100px;
   object-fit: contain;
 }
 
 #culture p {
-  margin: 4px 0 0;
-  font-size: 16px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.2;
   text-align: center;
 }
 
 #cuisine {
   flex: 1;
   flex-direction: column;
-  background-color: Gold;
+  background-color: red;
   height: 250px;
 }
 
@@ -68,7 +70,7 @@ nav {
 #footer {
   height: 50px;
   width: 100%;
-  background-color: PapayaWhip;
+  background-color: red;
 }
 
 body {
