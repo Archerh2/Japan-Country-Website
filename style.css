@@ -40,6 +40,18 @@ nav {
   background-color: Plum;
 }
 
+#culture img {
+  width: 90%;
+  height: 60%;
+  object-fit: contain;
+}
+
+#culture p {
+  margin: 4px 0 0;
+  font-size: 16px;
+  text-align: center;
+}
+
 #cuisine {
   flex: 1;
   flex-direction: column;
