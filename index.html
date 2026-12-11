@@ -1,56 +1,60 @@
-<Japan-Country-Website>
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Discovering Japan</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <link href="index.css" rel="stylesheet" type="text/css" />
+    <link href="style.css" rel="stylesheet" />
   </head>
   <body>
-    <script src="script.js"></script>
-    <div class="banner">
+    <header class="banner">
       <h1>Japan-Country-Website</h1>
-      
       <p>Discover Japan's traditions, cultures, and cuisine!</p>
-    </div>
+    </header>
 
+    <nav id="header" class="container" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#traditions">Traditions</a>
+      <a href="#culture">Culture</a>
+      <a href="#cuisine">Cuisine</a>
+    </nav>
 
-      <div id="header" class="container">
-        Home  Traditions  Culture  Cuisine  
-        
-      </div>
-    
-      <nav class="container">
-        Discovering more about Japan!
-      </nav>
-      
-      <div class="container">
-       
-        <div id='leftpanel' class="container">
-          <img src="https://www.bing.com/th/id/OIP.Z29qJCVYt8CPfSpj-5UbLgHaLH?w=193&h=290&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2"/>
+    <main id="home">
+      <p class="intro">Discovering more about Japan!</p>
+
+      <section class="container panels">
+        <div id="traditions" class="container">
+          <img
+            src="https://www.bing.com/th/id/OIP.Z29qJCVYt8CPfSpj-5UbLgHaLH?w=193&h=290&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2"
+            alt="A view of Japan"
+          />
         </div>
-        
-        <div id='centerpanel' class="container">
-          <img src="https://www.bing.com/th/id/OIP.NrBnRRzHAap9M9-Fp31HkAHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2"/>
 
+        <div id="culture" class="container">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj4G1KhQyNaYX5bwM0th0pIBUibzCndztoqnM57evCQg&s=10"
+            alt="A Japanese landscape"
+          />
+          <p>A Japanese landscape.</p>
         </div>
-        
-        <div id='rightpanel' class="container">
-          <img src="https://www.bing.com/th/id/OIP.MwFiC3jygQTMXnBpPXSp9QHaHa?w=420&h=420&rs=1&qlt=90&o=6&pid=ImgAns&rm=2"/>
+
+        <div id="cuisine" class="container">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg"
+            alt="Japan's national flag"
+          />
           <p>This is Japan's national flag.</p>
         </div>
-       <div id='footer' class="container">
-       
-      </div>
+      </section>
 
+      <p>これは日本語の翻訳です Some Japanese Language</p>
+      <a
+        href="https://www.kimkim.com/c/family-getaway-japan-15-days"
+        class="click_me"
+      >
+        JAPAN WEBSITE
+      </a>
+    </main>
 
-
-
-
-        <p>これは日本語の翻訳です Some Japanese Language</p>
-        <!-- Inline CSS -->
-        <a href="https://www.kimkim.com/c/family-getaway-japan-15-days" class="click_me" style="color:darkblue;"> JAPAN WEBSITE </a>
-      </div>  
-
-
+    <footer id="footer" class="container"></footer>
+  </body>
 </html>
