@@ -38,20 +38,23 @@ nav {
   flex-direction: column;
   height: 250px;
   background-color: Plum;
-  overflow: hidden;
+  box-sizing: border-box;
 }
 
 #culture img {
   width: 80%;
-  height: 100px;
+  height: 90px;
+  flex-shrink: 0;
   object-fit: contain;
 }
 
 #culture p {
   margin: 0;
+  padding: 0 10px;
   font-size: 12px;
   line-height: 1.2;
   text-align: center;
+  overflow-wrap: break-word;
 }
 
 #cuisine {
@@ -112,10 +115,4 @@ p {
     min-width: 0;
     height: 250px;
   }
-}
-
-#culture img {
-  width: 90%;
-  height: 90%;
-  object-fit: contain;
 }
