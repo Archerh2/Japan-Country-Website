@@ -2,7 +2,6 @@ div,
 nav {
   justify-content: center;
   align-items: center;
-  border: solid 1px black;
   font-size: 16pt;
   font-weight: bold;
 }
@@ -99,6 +98,11 @@ nav a:focus-visible {
 
 body {
   background-color: rgb(179, 35, 35);
+}
+
+.culture-page {
+  background-color: white;
+  color: red;
 }
 
 h1 {
