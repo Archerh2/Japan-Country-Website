@@ -72,12 +72,17 @@ nav a:focus-visible {
 
 .panels > div {
   box-sizing: border-box;
+  border: 1px solid black;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
   min-height: 250px;
   height: auto;
   padding: 8px;
+}
+
+.panels {
+  align-items: stretch;
 }
 
 .panels > div img {
@@ -114,7 +119,7 @@ h1 {
 }
 
 p {
-  font-family: verdana;
+  font-family: Arial, sans-serif;
   font-size: 20px;
 }
 
@@ -130,21 +135,10 @@ nav:hover {
   color: darkblue;
 }
 
-@media (max-width: 700px) {
-  nav {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
+
 
   .panels {
-    flex-direction: row;
-  }
-
-  #traditions,
-  #culture,
-  #cuisine {
-    flex: 1;
-    min-width: 0;
+    display: block;
   }
 }
 
@@ -163,6 +157,7 @@ hr{
   flex:1;
   margin:20px;
   border:solid 1px black;
+  align-self:stretch;
 }
 
 .center{
@@ -187,20 +182,7 @@ p{
   padding:20px;
 }
 *{
-  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-h1,
-h2,
-h3,
-nav a,
-.intro {
-  font-family: "Brush Script MT", "Segoe Script", cursive;
-  letter-spacing: 0.04em;
-}
-
-p {
-  font-style: italic;
+  font-family: Arial, sans-serif;
 }
 
 h1,
