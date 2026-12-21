@@ -99,9 +99,19 @@ nav a:focus-visible {
 }
 
 #footer {
-  height: 50px;
+  height: auto;
+  min-height: 50px;
   width: 100%;
   background-color: red;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#footer p {
+  margin: 0;
+  padding: 8px 12px;
+  text-align: center;
 }
 
 body {
